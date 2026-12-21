@@ -1,0 +1,15 @@
+NYRA END-USER LICENSE AGREEMENT  (template: have a lawyer review it before you rely on it)
+
+Copyright (c) 2026 Ayush Raj. All rights reserved.
+
+1. License. You may install and use Nyra on your own devices for personal use, free of charge.
+2. Restrictions. You may not copy (except for backup), redistribute, sell, rent or sublicense Nyra; you may not
+   modify it, or decompile, disassemble or reverse engineer it, except where the law says you may despite this restriction.
+3. Ownership. Nyra stays the property of the copyright holder. This agreement gives you a right to use it, not to own it.
+4. Third-party components. Nyra includes open-source software and uses AI models that are covered by their own licenses.
+   They are listed in THIRD_PARTY_NOTICES. Nothing here limits your rights under those licenses.
+5. No warranty. Nyra is provided "as is", without warranty of any kind. Beta software may contain errors.
+6. Limit of liability. To the extent the law allows, the copyright holder is not liable for any damage that results from using Nyra,
+   including actions Nyra performs on your computer at your request.
+7. Ending. This license ends automatically if you break these terms. Then you must delete all copies of Nyra.
+8. Contact: trugamzer@gmail.com
