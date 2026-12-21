@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nyra — a free voice AI assistant for Windows</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Nyra is a free voice AI assistant for Windows. It talks in 13 languages, opens apps and websites, plays YouTube, and runs on your own laptop. No account.">
+<meta property="og:title" content="Nyra — your voice AI assistant"><meta property="og:description" content="Free. Runs on your laptop. 13 languages.">
+<style>
+:root{--bg:#07070d;--tx:#eceaf6;--mu:#9a96b3;--a:#8b5cf6;--b:#ec4899;--c:#f59e0b;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(55vw 45vh at 10% 0,rgba(139,92,246,.28),transparent),radial-gradient(45vw 45vh at 95% 12%,rgba(245,158,11,.14),transparent),radial-gradient(55vw 50vh at 85% 100%,rgba(236,72,153,.2),transparent)}
+a{color:inherit}.wrap{max-width:1040px;margin:auto;padding:0 22px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{font-weight:800;font-size:22px;letter-spacing:.02em}.logo i{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a.l{margin-left:22px;color:var(--mu);text-decoration:none;font-size:15px}nav a.l:hover{color:var(--tx)}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;font-weight:650;text-decoration:none;border:1px solid var(--line);transition:.2s}
+.btn.p{background:linear-gradient(135deg,var(--a),var(--b),var(--c));border:0;color:#fff;box-shadow:0 10px 34px rgba(139,92,246,.35)}.btn:hover{transform:translateY(-2px)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:50px 0 70px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mu);font-size:19px;margin:18px 0 28px;max-width:520px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.note{color:var(--mu);font-size:13px;margin-top:14px}
+.av{display:grid;place-items:center}.av svg{width:min(340px,80vw);filter:drop-shadow(0 0 50px rgba(236,72,153,.45));animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+section{padding:56px 0}h2{font-size:32px;letter-spacing:-.01em;margin-bottom:8px}.sub{color:var(--mu);margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{padding:22px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02))}
+.card h3{font-size:18px;margin-bottom:6px}.card p{color:var(--mu);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+table{width:100%;border-collapse:collapse;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}th{color:var(--mu);font-weight:600;background:rgba(255,255,255,.04)}tr:last-child td{border:0}
+.tw{overflow-x:auto}
+details{border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px;background:rgba(255,255,255,.03)}summary{cursor:pointer;font-weight:600}details p{color:var(--mu);margin-top:10px}
+.box{text-align:center;padding:48px 22px;border-radius:26px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(139,92,246,.18),rgba(236,72,153,.1))}
+form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+input[type=email]{padding:13px 20px;border-radius:99px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--tx);font:inherit;min-width:260px}
+footer{padding:36px 0 50px;color:var(--mu);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:780px){.hero{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.cta{justify-content:center}nav a.l{display:none}}
+</style></head><body>
+<div class="wrap">
+<nav><div class="logo"><i>Nyra</i></div><div><a class="l" href="#features">Features</a><a class="l" href="#laptops">Laptops</a><a class="l" href="#privacy">Privacy</a><a class="l" href="#faq">FAQ</a><a class="btn p" style="margin-left:22px;padding:9px 20px" href="#download">Get Nyra</a></div></nav>
+
+<header class="hero"><div>
+<h1>Your voice assistant that <span>speaks your language</span></h1>
+<p class="lead">Nyra listens, talks back, and controls your Windows laptop by voice. Free. It runs on your own computer, so there is no account and no subscription.</p>
+<div class="cta"><a class="btn p" href="#download">Download for Windows</a><a class="btn" href="#features">See what it does</a></div>
+<p class="note">Free beta for Windows 10 and 11</p></div>
+<div class="av"><svg viewBox="0 0 100 100" aria-label="Nyra avatar"><defs><radialGradient id="g" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></radialGradient></defs>
+<circle cx="50" cy="50" r="38" fill="url(#g)"/><ellipse cx="38" cy="30" rx="14" ry="6" fill="#fff" opacity=".22" transform="rotate(-25 38 30)"/>
+<ellipse cx="38" cy="48" rx="4.4" ry="6" fill="#150b30"/><ellipse cx="62" cy="48" rx="4.4" ry="6" fill="#150b30"/><circle cx="36.8" cy="45.8" r="1.5" fill="#fff"/><circle cx="60.8" cy="45.8" r="1.5" fill="#fff"/>
+<ellipse cx="29" cy="58" rx="5" ry="3" fill="#ff7aa8" opacity=".45"/><ellipse cx="71" cy="58" rx="5" ry="3" fill="#ff7aa8" opacity=".45"/>
+<path d="M42 62 Q50 70 58 62" stroke="#150b30" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div></header>
+
+<section id="features"><h2>What Nyra can do</h2><p class="sub">Say "Hey Nyra" and just talk.</p>
+<div class="grid">
+<div class="card"><h3>13 languages</h3><p>Hindi, Hinglish, English and more. Switch any time and she answers in your language.</p></div>
+<div class="card"><h3>Controls your laptop</h3><p>Open apps and websites, change volume and brightness, type for you, lock the screen.</p></div>
+<div class="card"><h3>YouTube, ads skipped</h3><p>"Play a song" and it plays. Ads are skipped automatically.</p></div>
+<div class="card"><h3>A friendly avatar</h3><p>Nyra listens, thinks and speaks with a face that reacts to every moment.</p></div>
+<div class="card"><h3>Offline voice</h3><p>Her voice runs on your laptop in English, Hindi, Spanish, French, Portuguese, Japanese and Chinese.</p></div>
+<div class="card"><h3>Wake word</h3><p>She only answers after you say "Hey Nyra". You choose in Settings.</p></div></div></section>
+
+<section><h2>Speaks your language</h2><p class="sub">Choose it in one tap in Settings.</p>
+<div class="chips"><span>English</span><span>हिन्दी</span><span>Hinglish</span><span>Español</span><span>Français</span><span>Deutsch</span><span>Português</span><span>العربية</span><span>বাংলা</span><span>தமிழ்</span><span>日本語</span><span>中文</span><span>Русский</span></div></section>
+
+<section id="laptops"><h2>Works on strong and normal laptops</h2><p class="sub">Nyra checks your laptop and picks the best setup it can run smoothly.</p>
+<div class="tw"><table><tr><th>Your laptop</th><th>Setup</th><th>Result</th></tr>
+<tr><td>Strong graphics card (8 GB+)</td><td>Ultra / High</td><td>Best accuracy and smartest answers</td></tr>
+<tr><td>Gaming laptop (4–8 GB)</td><td>Balanced</td><td>Fast and smart</td></tr>
+<tr><td>Normal laptop, no graphics card</td><td>Light</td><td>Lighter, slower but works</td></tr></table></div></section>
+
+<section id="privacy"><h2>Private by design</h2><p class="sub">Your voice stays on your laptop.</p>
+<div class="grid"><div class="card"><h3>Runs locally</h3><p>Speech recognition and the AI run on your computer. Nothing is sent to us.</p></div>
+<div class="card"><h3>No account</h3><p>No sign-up, no tracking, no ads.</p></div>
+<div class="card"><h3>You are in control</h3><p>Turn the wake word and online voice on or off. Delete your data by deleting one file. <a href="privacy.html">Read the privacy page</a>.</p></div></div></section>
+
+<section id="download"><div class="box"><h2>Get Nyra</h2><p class="sub" style="margin-bottom:0">Free beta for Windows 10 and 11.</p>
+<p style="margin-top:22px"><a class="btn p" href="https://github.com/chemicalking857-commits/nyra-releases/releases/download/v0.1.0-beta/Nyra.zip">Download for Windows</a></p>
+<ol style="text-align:left;max-width:520px;margin:22px auto 0;color:var(--mu);padding-left:22px">
+<li>Install <a href="https://ollama.com/download" target="_blank" rel="noopener">Ollama</a> (free). It runs Nyra's AI on your laptop.</li>
+<li>Download <b>Nyra.zip</b> (about 213 MB) with the button above and unzip it.</li>
+<li>Double-click <b>Nyra.exe</b>. The first start downloads the AI models (a few GB), so please wait and watch the banner.</li></ol>
+<p class="note"><b>Beta:</b> this is an early version. If something does not work, please email me and I will fix it.</p>
+<p class="note">Windows may say "unknown publisher" on a new app. Click <b>More info</b>, then <b>Run anyway</b>.</p>
+<p style="margin-top:22px"><a class="btn" href="mailto:trugamzer@gmail.com?subject=Notify me about Nyra">Email me for updates</a></p></div></section>
+
+<section id="faq"><h2>Questions</h2><br>
+<details><summary>Is it really free?</summary><p>Yes, the beta is free to use.</p></details>
+<details><summary>Do I need internet?</summary><p>Only to download Nyra and its models the first time, and to use YouTube or the web. Her offline voice and AI work without it for supported languages.</p></details>
+<details><summary>What laptop do I need?</summary><p>Windows 10 or 11. A graphics card makes her faster, but normal laptops work too.</p></details>
+<details><summary>Is it safe to run?</summary><p>She can control your laptop only when you ask. Shutdown and restart ask for confirmation. See the privacy page for details.</p></details>
+<details><summary>How do I report a problem?</summary><p>Email <a href="mailto:trugamzer@gmail.com">trugamzer@gmail.com</a> with what you said, what happened, your laptop details, and the file <b>nyra.log</b> (press the Windows key and R together, type <b>%APPDATA%\Nyra</b> and press Enter).</p></details></section>
+
+<footer><div>© 2026 Nyra by Ayush Raj. All rights reserved.</div><div><a href="privacy.html">Privacy</a> · <a href="EULA.txt">License</a> · <a href="mailto:trugamzer@gmail.com">Contact</a></div></footer>
+</div></body></html>
