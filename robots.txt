@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chemicalking857-commits.github.io/nyra-releases/sitemap.xml
